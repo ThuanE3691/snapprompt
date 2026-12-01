@@ -18,9 +18,9 @@
 
 ## Why SnapPrompt
 
-Asking an AI about what is on your screen usually takes six steps across three apps: take a screenshot, open an editor, blur sensitive data, save a file, open a chat or terminal, and paste (or troubleshoot terminal clipboard quirks).
+It was released to fix my pain points. Even in the AI era, when I want to research something with AI, I still have to capture it, highlight or edit it in another app, and then paste it into Claude. Sometimes those extra steps make me not want to research at all
 
-This is one of my pain points. Even in the AI era, when I want to research something with AI, I still have to capture it, highlight or edit it in another app, and then paste it into Claude. Sometimes those extra steps make me not want to research at all
+Asking an AI about what is on your screen usually takes six steps across three apps: take a screenshot, open an editor, blur sensitive data, save a file, open a chat or terminal, and paste (or troubleshoot terminal clipboard quirks).
 
 **SnapPrompt** collapses that routine into one global shortcut and a question:
 
