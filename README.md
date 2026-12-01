@@ -35,9 +35,10 @@ Asking an AI about what is on your screen usually takes six steps across three a
 - **Offline OCR & text selection**: Recognize and select text directly inside any capture (`Alt+S`) using your OS OCR engine (**Windows OCR** + optional local **Xiaomi-OCR-0** on Windows, **Apple Vision** on macOS, **Tesseract OCR** on Linux). Nothing is uploaded for OCR.
 - **Annotation & pixel-destructive redaction**: Draw boxes, arrows, highlights, numbered steps, and crop right on the capture (`Alt+A`) or in the full editor (`Alt+E`). **Blur** (`B`) and **Pixelate** (`X`) destroy the underlying pixels before the image leaves the app, and **Auto-redact** detects emails, phone numbers, card numbers, API keys, and tokens locally in one click.
 - **Multi-page captures**: Attach up to 10 captures in one send (`Alt+N`) — handy for pairing a UI bug with DevTools console output or desktop + mobile viewports.
-- **Screen recording**: Record a region, window, or monitor to MP4 (H.264) with system audio.
+- **Capture shelf**: Every capture leaves a thumbnail on a small shelf at the bottom left of the screen. Ask about it later, Quick Edit it, drag it into another app as a PNG, or select several to ask about them as one multi-page capture. With **Capture first**, `Ctrl+Shift+1` puts the region straight on the shelf. The shelf hides itself when left alone and is emptied when the app quits.
+- **Screen recording**: Record a region, window, or monitor to MP4 (H.264) with system audio (`Ctrl+Shift+R`). A small control pauses, stops and saves, or discards the recording, and recordings show up in History and Gallery.
 - **Bring your own AI provider**: Uses your existing **Claude Code CLI** sign-in by default (SnapPrompt stores no AI passwords or keys). Also supports **Ollama** (100% local vision models), **OpenAI Codex CLI**, **GitHub Copilot CLI**, and **ChatGPT desktop** (macOS).
-- **Local History & Gallery**: Search past captures and questions locally with configurable auto-delete schedules (immediately after send, 24 hours, or 7 days).
+- **Local History & Gallery**: Search past captures and questions locally, filter by the AI provider that answered, with configurable auto-delete schedules (immediately after send, 24 hours, or 7 days).
 
 ## Screenshots
 
